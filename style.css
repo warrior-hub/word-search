@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #f4f6f8;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* HEADER */
+header {
+    background: #1e272e;
+    color: #fff;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    color: #fff;
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    padding: 80px 20px;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 36px;
+}
+
+.hero p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* SEARCH */
+.search-area {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.search-area input {
+    width: 300px;
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+}
+
+.search-area button {
+    padding: 12px 20px;
+    border: none;
+    background: #1e272e;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.search-area button:hover {
+    background: #000;
+}
+
+/* CONTENT */
+.content {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+    width: 100%;
+}
+
+.result {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.result h2 {
+    font-size: 28px;
+}
+
+.phonetic {
+    color: #777;
+}
+
+.meaning {
+    margin-top: 20px;
+}
+
+.meaning h4 {
+    color: #4facfe;
+}
+
+.example {
+    margin-top: 15px;
+}
+
+/* FOOTER */
+footer {
+    background: #1e272e;
+    color: #ccc;
+    text-align: center;
+    padding: 15px;
+    margin-top: auto;
+}
